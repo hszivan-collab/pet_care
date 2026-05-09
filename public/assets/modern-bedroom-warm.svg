@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-label="Warm modern bedroom with low platform bed, wood slat wall, pendant lights and city window">
+  <defs>
+    <linearGradient id="wallWarm" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#eee8df"/>
+      <stop offset="0.55" stop-color="#d8cec0"/>
+      <stop offset="1" stop-color="#bfb0a0"/>
+    </linearGradient>
+    <linearGradient id="floorWarm" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#b58e66"/>
+      <stop offset="1" stop-color="#7a563c"/>
+    </linearGradient>
+    <linearGradient id="windowGlow" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f6dba8"/>
+      <stop offset="0.55" stop-color="#d99b78"/>
+      <stop offset="1" stop-color="#6e7f9d"/>
+    </linearGradient>
+    <linearGradient id="linenWarm" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f6f2ec"/>
+      <stop offset="1" stop-color="#c9beb2"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="34" stdDeviation="25" flood-color="#2c211a" flood-opacity="0.28"/>
+    </filter>
+    <filter id="lampGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="28" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#wallWarm)"/>
+  <path d="M0 670 L1600 590 L1600 1000 L0 1000 Z" fill="url(#floorWarm)"/>
+  <path d="M0 670 L1600 590" stroke="#fff7ea" stroke-opacity="0.35" stroke-width="4"/>
+
+  <g opacity="0.58">
+    <rect x="95" y="130" width="510" height="650" rx="4" fill="#9b7251"/>
+    <g fill="#c59a70">
+      <rect x="115" y="130" width="18" height="650"/>
+      <rect x="158" y="130" width="22" height="650"/>
+      <rect x="205" y="130" width="15" height="650"/>
+      <rect x="250" y="130" width="25" height="650"/>
+      <rect x="304" y="130" width="18" height="650"/>
+      <rect x="349" y="130" width="21" height="650"/>
+      <rect x="399" y="130" width="16" height="650"/>
+      <rect x="444" y="130" width="24" height="650"/>
+      <rect x="500" y="130" width="17" height="650"/>
+      <rect x="544" y="130" width="22" height="650"/>
+    </g>
+  </g>
+
+  <g transform="translate(1025 94)">
+    <rect x="0" y="0" width="430" height="495" rx="8" fill="#2d3441"/>
+    <rect x="20" y="20" width="390" height="455" rx="3" fill="url(#windowGlow)"/>
+    <path d="M20 354 C90 300 160 336 226 292 C285 252 336 286 410 235 L410 475 L20 475 Z" fill="#303d50" opacity="0.38"/>
+    <g fill="#f9d67c" opacity="0.62">
+      <rect x="72" y="235" width="22" height="68" rx="2"/>
+      <rect x="116" y="205" width="30" height="98" rx="2"/>
+      <rect x="174" y="255" width="21" height="48" rx="2"/>
+      <rect x="250" y="190" width="34" height="115" rx="2"/>
+      <rect x="315" y="225" width="25" height="78" rx="2"/>
+    </g>
+    <path d="M215 20 L215 475 M20 248 L410 248" stroke="#2d3441" stroke-width="12"/>
+  </g>
+
+  <g filter="url(#softShadow)">
+    <path d="M355 586 C540 552 790 545 970 585 L1132 795 C843 862 501 850 220 792 Z" fill="#6f594d"/>
+    <path d="M317 528 C500 492 792 487 1008 530 L1132 711 C848 778 475 773 215 711 Z" fill="#ab8d77"/>
+    <path d="M375 473 C555 430 760 428 930 470 L1010 608 C807 647 545 650 305 610 Z" fill="url(#linenWarm)"/>
+    <path d="M435 453 C570 424 730 424 865 452 L909 530 C748 558 568 558 392 531 Z" fill="#f4ede4"/>
+    <path d="M365 596 C546 638 837 639 1030 594 L1131 710 C846 778 474 771 215 710 Z" fill="#ded2c6"/>
+    <path d="M552 532 C649 511 744 511 845 531 L885 607 C768 627 632 628 513 607 Z" fill="#997a6b" opacity="0.72"/>
+  </g>
+
+  <g>
+    <path d="M258 543 C309 522 372 516 428 526 L457 582 C388 597 313 596 237 579 Z" fill="#d8cfc6"/>
+    <path d="M438 507 C506 484 594 482 665 507 L698 575 C615 592 512 590 419 572 Z" fill="#ece5dc"/>
+    <path d="M710 504 C780 482 874 484 948 512 L974 578 C884 591 786 589 692 571 Z" fill="#cfc4b9"/>
+  </g>
+
+  <g>
+    <rect x="169" y="590" width="150" height="122" rx="9" fill="#574236"/>
+    <rect x="188" y="562" width="112" height="48" rx="6" fill="#7a5d49"/>
+    <circle cx="246" cy="585" r="5" fill="#d6b27d"/>
+    <rect x="1075" y="585" width="150" height="122" rx="9" fill="#514239"/>
+    <rect x="1096" y="558" width="107" height="51" rx="6" fill="#745d4f"/>
+    <circle cx="1150" cy="584" r="5" fill="#d6b27d"/>
+  </g>
+
+  <g filter="url(#lampGlow)">
+    <path d="M252 83 L252 335" stroke="#42352d" stroke-width="5"/>
+    <path d="M213 335 C220 285 286 285 293 335 L279 382 L227 382 Z" fill="#232120"/>
+    <ellipse cx="253" cy="386" rx="38" ry="10" fill="#f4c66f" opacity="0.85"/>
+    <circle cx="253" cy="390" r="92" fill="#f2bd68" opacity="0.12"/>
+
+    <path d="M1182 52 L1182 316" stroke="#42352d" stroke-width="5"/>
+    <path d="M1144 316 C1151 268 1214 268 1221 316 L1208 361 L1157 361 Z" fill="#242120"/>
+    <ellipse cx="1182" cy="365" rx="36" ry="9" fill="#f4c66f" opacity="0.85"/>
+    <circle cx="1182" cy="369" r="88" fill="#f2bd68" opacity="0.12"/>
+  </g>
+
+  <g>
+    <ellipse cx="1300" cy="808" rx="132" ry="35" fill="#553f32" opacity="0.24"/>
+    <rect x="1262" y="646" width="68" height="142" rx="34" fill="#4a6b5d"/>
+    <path d="M1279 655 C1225 610 1195 552 1217 499 C1271 537 1291 600 1279 655 Z" fill="#5d8b77"/>
+    <path d="M1308 645 C1339 584 1391 553 1441 558 C1416 619 1361 651 1308 645 Z" fill="#79a58d"/>
+    <path d="M1289 641 C1264 582 1269 530 1303 491 C1336 550 1328 606 1289 641 Z" fill="#6b9b83"/>
+    <rect x="1242" y="767" width="108" height="72" rx="12" fill="#c5a072"/>
+  </g>
+
+  <g opacity="0.22" fill="none" stroke="#fff4e5" stroke-width="2">
+    <path d="M78 882 C214 832 363 818 522 842 C682 866 822 868 961 830 C1086 796 1247 794 1488 854"/>
+    <path d="M91 924 C257 889 380 883 529 904 C720 932 899 915 1064 877 C1208 844 1345 855 1516 903"/>
+  </g>
+</svg>

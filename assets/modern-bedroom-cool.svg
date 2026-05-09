@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-label="Cool modern bedroom with upholstered bed, concrete walls, arch window and minimalist furniture">
+  <defs>
+    <linearGradient id="wallCool" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#eef1ef"/>
+      <stop offset="0.55" stop-color="#c9d0ca"/>
+      <stop offset="1" stop-color="#8f9994"/>
+    </linearGradient>
+    <linearGradient id="floorCool" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#d2c3ae"/>
+      <stop offset="1" stop-color="#8d765d"/>
+    </linearGradient>
+    <linearGradient id="skyCool" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#91b7ca"/>
+      <stop offset="0.55" stop-color="#dfe8e4"/>
+      <stop offset="1" stop-color="#f7d4b2"/>
+    </linearGradient>
+    <linearGradient id="duvetCool" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f8f8f4"/>
+      <stop offset="0.55" stop-color="#d7ddd8"/>
+      <stop offset="1" stop-color="#a8b2ad"/>
+    </linearGradient>
+    <filter id="deepShadow" x="-20%" y="-20%" width="150%" height="170%">
+      <feDropShadow dx="0" dy="38" stdDeviation="24" flood-color="#24302d" flood-opacity="0.25"/>
+    </filter>
+    <filter id="softGlow" x="-120%" y="-120%" width="340%" height="340%">
+      <feGaussianBlur stdDeviation="34" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#wallCool)"/>
+  <path d="M0 635 L1600 676 L1600 1000 L0 1000 Z" fill="url(#floorCool)"/>
+  <path d="M0 635 L1600 676" stroke="#ffffff" stroke-opacity="0.35" stroke-width="4"/>
+
+  <g opacity="0.18" stroke="#45514d" stroke-width="2">
+    <path d="M82 187 C240 163 347 205 497 184 C632 165 755 120 890 154 C1043 193 1159 181 1305 142"/>
+    <path d="M114 295 C291 251 467 310 641 268 C781 234 928 248 1047 284 C1190 326 1341 287 1496 252"/>
+    <path d="M65 437 C215 419 402 475 569 433 C730 393 885 420 1017 454 C1193 498 1320 448 1506 420"/>
+  </g>
+
+  <g transform="translate(143 96)">
+    <path d="M180 0 C279 0 360 81 360 180 L360 535 L0 535 L0 180 C0 81 81 0 180 0 Z" fill="#2d3940"/>
+    <path d="M180 24 C266 24 336 94 336 180 L336 511 L24 511 L24 180 C24 94 94 24 180 24 Z" fill="url(#skyCool)"/>
+    <path d="M24 365 C81 324 144 338 198 294 C249 253 286 264 336 234 L336 511 L24 511 Z" fill="#5e786f" opacity="0.32"/>
+    <path d="M180 24 L180 511 M24 296 L336 296" stroke="#2d3940" stroke-width="12"/>
+    <g fill="#ffffff" opacity="0.38">
+      <circle cx="116" cy="126" r="12"/>
+      <circle cx="266" cy="157" r="7"/>
+      <circle cx="234" cy="89" r="5"/>
+    </g>
+  </g>
+
+  <g transform="translate(996 130)">
+    <rect x="0" y="0" width="396" height="548" rx="7" fill="#52615a"/>
+    <rect x="28" y="34" width="340" height="470" rx="5" fill="#eef0eb"/>
+    <path d="M62 312 C111 265 173 272 221 229 C265 189 309 196 368 158 L368 504 L62 504 Z" fill="#9db6aa" opacity="0.36"/>
+    <rect x="182" y="34" width="12" height="470" fill="#52615a"/>
+    <rect x="28" y="262" width="340" height="12" fill="#52615a"/>
+  </g>
+
+  <g filter="url(#deepShadow)">
+    <path d="M423 512 C604 471 837 470 1027 514 L1124 733 C845 815 510 813 250 734 Z" fill="#596b64"/>
+    <path d="M347 558 C569 508 866 503 1081 557 L1228 772 C857 883 454 864 136 772 Z" fill="#53675f"/>
+    <path d="M397 487 C581 444 833 443 1024 488 L1087 625 C851 681 554 683 314 625 Z" fill="url(#duvetCool)"/>
+    <path d="M478 463 C627 429 790 429 942 464 L977 544 C790 580 618 579 443 544 Z" fill="#f4f3ed"/>
+    <path d="M320 625 C550 682 864 684 1121 627 L1228 771 C858 883 454 865 136 772 Z" fill="#c6d0ca"/>
+    <path d="M613 542 C721 520 818 520 930 543 L963 627 C821 654 692 653 574 626 Z" fill="#7f918a" opacity="0.75"/>
+  </g>
+
+  <g>
+    <path d="M351 506 C411 484 487 484 550 506 L577 571 C500 589 414 587 329 567 Z" fill="#dfe4df"/>
+    <path d="M575 491 C647 467 745 468 815 492 L843 562 C756 582 651 581 552 560 Z" fill="#eef0eb"/>
+    <path d="M840 492 C919 469 1011 475 1074 506 L1087 570 C1010 585 928 583 825 560 Z" fill="#cbd4cf"/>
+  </g>
+
+  <g>
+    <rect x="185" y="696" width="165" height="122" rx="8" fill="#37413e"/>
+    <rect x="213" y="666" width="110" height="48" rx="8" fill="#6e8278"/>
+    <circle cx="270" cy="690" r="5" fill="#d6b784"/>
+    <rect x="1168" y="697" width="160" height="121" rx="8" fill="#3e4643"/>
+    <rect x="1196" y="668" width="105" height="49" rx="8" fill="#7d8c83"/>
+    <circle cx="1250" cy="692" r="5" fill="#d6b784"/>
+  </g>
+
+  <g filter="url(#softGlow)">
+    <path d="M732 64 L732 258" stroke="#46534e" stroke-width="5"/>
+    <circle cx="732" cy="304" r="74" fill="#f6f1dc" opacity="0.18"/>
+    <path d="M687 258 C696 207 768 207 777 258 L759 325 L705 325 Z" fill="#d9d3c3"/>
+    <ellipse cx="732" cy="328" rx="42" ry="12" fill="#fff1b5" opacity="0.82"/>
+
+    <path d="M1378 72 L1378 248" stroke="#46534e" stroke-width="5"/>
+    <circle cx="1378" cy="292" r="68" fill="#f6f1dc" opacity="0.15"/>
+    <path d="M1340 248 C1347 204 1409 204 1416 248 L1401 306 L1355 306 Z" fill="#d9d3c3"/>
+    <ellipse cx="1378" cy="309" rx="36" ry="10" fill="#fff1b5" opacity="0.8"/>
+  </g>
+
+  <g>
+    <ellipse cx="1403" cy="841" rx="116" ry="32" fill="#3a433f" opacity="0.18"/>
+    <rect x="1350" y="762" width="106" height="84" rx="11" fill="#b8a17f"/>
+    <rect x="1374" y="621" width="58" height="160" rx="29" fill="#4f695f"/>
+    <path d="M1393 644 C1338 588 1325 532 1360 484 C1404 534 1414 596 1393 644 Z" fill="#648678"/>
+    <path d="M1417 649 C1450 584 1509 556 1553 574 C1522 633 1472 659 1417 649 Z" fill="#87a898"/>
+    <path d="M1386 643 C1362 582 1375 531 1421 497 C1446 560 1435 611 1386 643 Z" fill="#789b8c"/>
+  </g>
+
+  <g opacity="0.18" fill="none" stroke="#f6f0e4" stroke-width="2">
+    <path d="M60 846 C248 806 440 834 595 855 C771 879 948 854 1102 825 C1267 794 1383 807 1530 848"/>
+    <path d="M82 904 C274 864 440 883 636 908 C816 932 1004 908 1167 874 C1314 844 1434 858 1526 889"/>
+  </g>
+</svg>
